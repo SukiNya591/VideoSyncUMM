@@ -2,8 +2,9 @@
   "Releases": [
     {
       "Id": "ADOFAIFixPack",
-      "Version": "1.14.2",
-      "DownloadUrl": "https://github.com/SukiNya591/VideoSyncUMM/releases/download/v1.14.2/ADOFAIFixPack_v1.14.2.zip"
+      "Version": "1.15.0",
+      "DownloadUrl": "https://github.com/SukiNya591/VideoSyncUMM/releases/download/v1.15.0/ADOFAIFixPack_v1.15.0.zip",
+      "Sha256": "5E7BEF702D6DA8FF7FCF64A3B523409B91FEE8E026CD24C3974135CC238D9A67"
     }
   ]
 }
